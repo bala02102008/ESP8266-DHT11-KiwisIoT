@@ -52,7 +52,7 @@ DHT11 Sensor → ESP8266 NodeMCU → Wi-Fi → KiwisIoT → IoT Dashboard
 - **Adafruit Unified Sensor** library
 - KiwisIoT account + Wi-Fi connection
 
-See [docs/SETUP.md](docs/SETUP.md) for step-by-step installation.
+
 
 ## 🔌 Circuit Connection
 
