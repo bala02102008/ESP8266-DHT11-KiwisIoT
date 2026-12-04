@@ -65,7 +65,7 @@ DHT11 Sensor → ESP8266 NodeMCU → Wi-Fi → KiwisIoT → IoT Dashboard
 <img width="1452" height="1083" alt="image" src="https://github.com/user-attachments/assets/e55927c0-b375-4423-ac3a-778a2eac822a" />
 
 
-![Circuit diagram](docs/images/circuit-diagram.png)
+
 
 
 
