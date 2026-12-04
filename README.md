@@ -143,6 +143,4 @@ esp8266-dht11-kiwisiot/
         └── real-hardware-setup.jpg
 ```
 
-## 📄 License
 
-Released under the [MIT License](LICENSE).
