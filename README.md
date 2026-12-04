@@ -119,9 +119,6 @@ Environmental monitoring · Room monitoring · Weather monitoring · Greenhouse 
 - Sending multiple values to separate KiwisIoT channels
 - Configuring dashboard widgets and monitoring remotely over Wi-Fi
 
-## 🛠️ Troubleshooting
-
-See [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
 
 ## 📁 Repository Structure
 
