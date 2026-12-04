@@ -106,7 +106,13 @@ kiwisiot.send("1", humidityData);     // Humidity
 
 ## 🌍 Applications
 
-Environmental monitoring · Room monitoring · Weather monitoring · Greenhouse monitoring · Smart agriculture · Indoor climate monitoring · Automation projects
+Environmental monitoring 
+· Room monitoring
+· Weather monitoring 
+· Greenhouse monitoring 
+· Smart agriculture 
+· Indoor climate monitoring 
+· Automation projects
 
 ## 🎓 What You'll Learn
 
