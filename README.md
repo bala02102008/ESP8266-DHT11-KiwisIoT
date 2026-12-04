@@ -67,7 +67,7 @@ DHT11 Sensor → ESP8266 NodeMCU → Wi-Fi → KiwisIoT → IoT Dashboard
 
 ![Circuit diagram](docs/images/circuit-diagram.png)
 
-More details: [docs/WIRING.md](docs/WIRING.md)
+
 
 ## ▶️ Quick Start
 
