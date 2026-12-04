@@ -7,7 +7,7 @@
 
 Monitor **temperature** and **humidity** in real time using a **DHT11** sensor and an **ESP8266 NodeMCU**. The ESP8266 reads both values and sends them over Wi-Fi to a **KiwisIoT** dashboard, using two separate channels.
 
-![KiwisIoT Dashboard](docs/images/kiwisiot-dashboard.jpg)
+
 
 ---
 
